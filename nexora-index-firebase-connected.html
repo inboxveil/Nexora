@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<meta name="description" content="Nexora Logistics — considered shipping and freight solutions.">
+<title>Nexora Logistics | Moving Your World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#07111f;--navy2:#0c1b2c;--gold:#c8a45d;--gold2:#e2c98e;--cream:#f3f0e9;--ink:#17202a;--muted:#a9b0b8;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}.announcement{background:#050b13;color:#cdb579;text-align:center;font-size:10px;letter-spacing:.2em;padding:9px 15px}.announcement span{padding:0 10px;color:#fff}
+.site-header{height:84px;background:rgba(7,17,31,.98);display:flex;align-items:center;justify-content:space-between;padding:0 6.5%;position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(255,255,255,.08)}.brand{display:flex;align-items:center;gap:12px;color:white}.brand-symbol{width:39px;height:39px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 25px var(--serif)}.brand-name{font-weight:700;letter-spacing:.18em;font-size:15px;line-height:1.1}.brand-name small{display:block;font-size:8px;letter-spacing:.38em;color:var(--gold);margin-top:6px}.navigation{display:flex;align-items:center;gap:25px;color:#e4e8ec;font-size:12px}.navigation>a:hover{color:var(--gold2)}.nav-cta{padding:12px 17px;border:1px solid var(--gold);color:var(--gold2)}.menu-toggle{display:none;background:none;color:white;border:0;font-size:26px}
+.hero{min-height:calc(100vh - 110px);position:relative;display:flex;align-items:center;padding:105px 10%;color:white;background:url("https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=2200&q=90") center/cover no-repeat}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,10,19,.94),rgba(3,10,19,.62) 55%,rgba(3,10,19,.1)),linear-gradient(0deg,rgba(3,10,19,.35),transparent)}.hero-content{position:relative;max-width:760px}.eyebrow{font-size:10px;letter-spacing:.23em;font-weight:700;color:#9b793d}.light{color:var(--gold2)}h1,h2,h3,p{margin-top:0}.hero h1{font:500 clamp(54px,8vw,105px)/1.04 var(--serif);letter-spacing:-.04em;margin:28px 0}.hero h1 em,h2 em{color:var(--gold2);font-weight:500}.hero-copy{max-width:570px;color:#d1d7dd;font-size:17px;line-height:1.9}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:35px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:16px 22px;font-size:11px;font-weight:700;letter-spacing:.06em;border:1px solid transparent;cursor:pointer}.gold{background:var(--gold);color:#101720}.ghost{border-color:rgba(255,255,255,.55);color:white}.hero-bottom{margin-top:85px;color:var(--gold2);font-size:9px;letter-spacing:.18em}
+.intro{background:var(--gold);padding:28px 9%;display:flex;justify-content:space-between;gap:30px;align-items:center}.intro p{margin:0}.intro p:first-child{font-size:10px;letter-spacing:.18em;font-weight:700}.intro p:last-child{max-width:590px;font:20px var(--serif)}
+.section{padding:110px 9%}.about{display:grid;grid-template-columns:1.08fr .92fr;gap:9%;align-items:center}.frame{height:550px;position:relative}.tag{position:absolute;bottom:20px;left:20px;background:var(--navy);color:var(--gold2);padding:11px 15px;font-size:9px;letter-spacing:.16em}.copy h2,.heading h2,.quote-intro h2,.closing h2{font:500 clamp(39px,5vw,65px)/1.12 var(--serif);letter-spacing:-.03em;margin:22px 0}.copy h2 em,.heading h2 em{color:#a9874b}.copy p:not(.eyebrow){color:#68717b;font-size:14px;line-height:1.9}.copy .lead{font:22px/1.5 var(--serif)!important;color:#27313b!important}.under{display:inline-block;margin-top:20px;padding-bottom:8px;border-bottom:1px solid var(--gold);font-size:12px;font-weight:700}
+.stats{background:var(--navy);color:white;padding:35px 9%;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stats div{display:flex;align-items:center;gap:15px;border-right:1px solid #ffffff24}.stats div:last-child{border:0}.stats strong{font:36px var(--serif);color:var(--gold)}.stats span{font-size:9px;letter-spacing:.15em;color:#c1c8ce}
+.services{background:#ebe8e0}.heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:45px}.heading>p{max-width:380px;color:#68717b;font-size:13px;line-height:1.9}.grid{display:grid;grid-template-columns:1fr 1fr 1fr;grid-auto-rows:330px;gap:17px}.service{position:relative;overflow:hidden;background:#152233;color:white}.service:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,10,18,.94),rgba(4,10,18,.02) 75%)}.service img{transition:transform .7s}.service:hover img{transform:scale(1.06)}.service.large{grid-column:span 2}.service-text{position:absolute;z-index:1;left:25px;right:25px;bottom:20px}.service-text span{font-size:9px;letter-spacing:.18em;color:var(--gold2)}.service-text h3{font:29px var(--serif);margin:8px 0}.service-text p{font-size:12px;color:#d5dbe0;max-width:440px}.service-text a{font-size:10px;color:var(--gold2)}
+.banner{height:570px;position:relative;color:white}.banner img{position:absolute;inset:0}.banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,12,22,.88),rgba(5,12,22,.15))}.banner-content{position:absolute;z-index:1;left:10%;top:50%;transform:translateY(-50%)}.banner h2{font:58px/1.1 var(--serif);margin:20px 0 30px}
+.approach{background:#f7f5ef}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.step{border-top:1px solid #c8b58c;padding-top:20px}.step span{font:34px var(--serif);color:#a9874b}.step h3{font:22px var(--serif);margin:17px 0 10px}.step p{font-size:12px;color:#707983;line-height:1.8}
+.mosaic{background:var(--navy);padding:80px 9%;display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:210px 210px;gap:14px}.mosaic-title{grid-row:span 2;align-self:center;color:white}.mosaic-title h2{font:48px/1.12 var(--serif)}.mosaic-title em{color:var(--gold2)}
+.quote{background:var(--navy2);color:white;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:start}.quote-intro h2{font-size:62px}.quote-intro>p:not(.eyebrow){color:#c0c8d0;max-width:430px;line-height:1.9}.quote-form{background:#f7f5ef;color:var(--ink);padding:35px}.quote-form h3{font:30px var(--serif);margin-bottom:5px}.quote-form label{display:block;font-size:10px;font-weight:700;margin:15px 0 6px}.quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:13px;border:1px solid #d9d6ce;background:white;font:13px var(--sans);color:#1b2631;border-radius:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}.submit{width:100%;margin-top:20px;border:0}.message{font-size:12px;margin-top:12px}.quote-form small{display:block;color:#77808a;font-size:9px;line-height:1.6;margin-top:12px}
+.reviews{background:#ebe8e0;text-align:center}.review-note{max-width:740px;margin:25px auto;padding:32px;border:1px solid #cfc6b4;color:#68717b;font-size:13px}.review-note strong{display:block;color:#9b793d;font-size:10px;letter-spacing:.18em;margin-bottom:10px}
+.closing{background:linear-gradient(90deg,rgba(5,12,22,.88),rgba(5,12,22,.72)),url("https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=1800&q=85") center/cover;text-align:center;color:white;padding:100px 8%}.closing h2{font-size:65px;margin:20px 0 30px}
+footer{background:#050b13;color:#e8ebee;padding:60px 9% 20px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:30px;padding-bottom:45px}.footer-grid h4{font-size:9px;letter-spacing:.2em;color:var(--gold2)}.footer-grid a,.footer-grid p{display:block;font-size:11px;color:#b7c0c8;margin:12px 0}.footer-bottom{border-top:1px solid #ffffff24;padding-top:20px;display:flex;justify-content:space-between;color:#89939d;font-size:9px}
+@media(max-width:850px){.navigation{gap:12px;font-size:10px}.site-header{padding:0 4%}.section{padding:80px 6%}.about{gap:5%}.frame{height:430px}.grid{grid-auto-rows:290px}.quote{gap:4%}.quote-form{padding:24px}}
+@media(max-width:680px){.announcement{font-size:8px}.site-header{height:70px;padding:0 5%}.menu-toggle{display:block}.navigation{display:none;position:absolute;top:70px;left:0;right:0;background:#07111f;padding:18px 6%;flex-direction:column;align-items:stretch;gap:0}.navigation.open{display:flex}.navigation a{padding:12px 0;border-bottom:1px solid #ffffff20}.navigation .nav-cta{margin-top:10px;padding:12px}.hero{min-height:calc(100svh - 95px);padding:80px 7% 50px;background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(3,10,19,.92),rgba(3,10,19,.5))}.hero h1{font-size:clamp(49px,13vw,70px)}.hero-copy{font-size:14px}.hero-bottom{margin-top:60px}.intro{display:block;padding:24px 7%}.intro p:last-child{font-size:18px;margin-top:9px}.section{padding:70px 7%}.about{grid-template-columns:1fr;gap:30px}.frame{height:330px}.copy h2,.heading h2{font-size:43px}.heading{display:block}.heading>p{margin-top:18px}.stats{grid-template-columns:1fr 1fr;padding:25px 7%;gap:20px}.stats div{border:0}.stats strong{font-size:28px}.stats span{font-size:8px}.grid{grid-template-columns:1fr;grid-auto-rows:300px}.service.large{grid-column:auto}.banner{height:430px}.banner-content{left:7%;right:7%}.banner h2{font-size:46px}.steps{grid-template-columns:1fr 1fr;gap:25px 17px}.mosaic{padding:60px 7%;grid-template-columns:1fr 1fr;grid-template-rows:auto 150px 150px}.mosaic-title{grid-column:span 2;grid-row:auto}.mosaic-title h2{font-size:42px}.quote{grid-template-columns:1fr;gap:30px}.quote-intro h2{font-size:48px}.quote-form{padding:22px 17px}.row{grid-template-columns:1fr;gap:0}.closing{padding:75px 7%}.closing h2{font-size:49px}.footer-grid{grid-template-columns:1fr 1fr;gap:20px}.footer-grid>div:first-child{grid-column:span 2}.footer-bottom{display:block;line-height:2}}
+</style>
+</head>
+<body>
+<div class="announcement">LOGISTICS WITHOUT LIMITS <span>•</span> SHIPPING SOLUTIONS BUILT AROUND YOU</div>
+<header class="site-header">
+<a class="brand" href="#home"><span class="brand-symbol">N</span><span class="brand-name">NEXORA<small>LOGISTICS</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+<nav class="navigation" id="navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="nav-cta" href="#quote">Request a quote ↗</a></nav>
+</header>
+<main>
+<section class="hero" id="home"><div class="hero-content"><p class="eyebrow light">MOVING YOUR WORLD · DELIVERING POSSIBILITIES</p><h1>Every journey<br>has a <em>destination.</em></h1><p class="hero-copy">Thoughtful logistics. Dependable coordination. Shipping solutions that help your business and your world keep moving.</p><div class="actions"><a class="btn gold" href="#quote">Plan your shipment ↗</a><a class="btn ghost" href="#services">Explore our services</a></div><div class="hero-bottom">01 / 15 &nbsp; — &nbsp; GLOBAL CONNECTIONS. PERSONAL SERVICE.</div></div></section>
+<section class="intro"><p>BUILT ON CARE. CONNECTED BY PURPOSE.</p><p>From the first mile to the final destination, every shipment deserves attention.</p></section>
+<section class="section about" id="about"><div class="frame"><img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1400&q=85" alt="Cargo containers at port" loading="lazy"><span class="tag">01 — THE BIG PICTURE</span></div><div class="copy"><p class="eyebrow">A MORE CONSIDERED WAY TO MOVE</p><h2>Logistics is more<br>than moving <em>cargo.</em></h2><p class="lead">It's about moving opportunities, supporting businesses and connecting people to what matters.</p><p>Nexora Logistics is being built around clear communication, careful coordination and practical shipping solutions. Tell us what you need to move, and let's explore the right next step together.</p><a class="under" href="#quote">Let's discuss your shipment →</a></div></section>
+<section class="stats"><div><strong>01</strong><span>PERSONAL APPROACH</span></div><div><strong>02</strong><span>CONNECTED SOLUTIONS</span></div><div><strong>03</strong><span>CAREFUL COORDINATION</span></div><div><strong>04</strong><span>CLIENT-LED SERVICE</span></div></section>
+<section class="section services" id="services"><div class="heading"><div><p class="eyebrow">WHAT WE CAN HELP WITH</p><h2>Solutions for every<br><em>kind of journey.</em></h2></div><p>Explore our service areas and tell us what your shipment requires. We'll follow up to discuss availability and arrangements.</p></div><div class="grid">
+<article class="service large"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1300&q=85" alt="Freight containers" loading="lazy"><div class="service-text"><span>02 / FREIGHT</span><h3>Freight forwarding</h3><p>Coordinated freight arrangements for cargo moving between destinations.</p><a href="#quote">Discuss this service ↗</a></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1000&q=85" alt="Packages" loading="lazy"><div class="service-text"><span>03 / PARCELS</span><h3>Parcel shipping</h3><p>Shipping options for packages and business orders.</p><a href="#quote">Discuss this service ↗</a></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1000&q=85" alt="Warehouse" loading="lazy"><div class="service-text"><span>04 / STORAGE</span><h3>Warehousing</h3><p>Storage and handling solutions for logistics needs.</p><a href="#quote">Discuss this service ↗</a></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1000&q=85" alt="Freight truck" loading="lazy"><div class="service-text"><span>05 / TRANSPORT</span><h3>Ground transportation</h3><p>Road transport coordination for planned cargo movement.</p><a href="#quote">Discuss this service ↗</a></div></article>
+<article class="service"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85" alt="Aircraft" loading="lazy"><div class="service-text"><span>06 / AIR</span><h3>Air cargo enquiries</h3><p>Tell us about time-sensitive cargo and your preferred route.</p><a href="#quote">Discuss this service ↗</a></div></article>
+</div></section>
+<section class="banner"><img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?auto=format&fit=crop&w=2000&q=85" alt="Aerial port view" loading="lazy"><div class="banner-content"><p class="eyebrow light">CONNECTED THINKING. PRACTICAL SOLUTIONS.</p><h2>Ready for the next<br><em>move forward.</em></h2><a class="btn gold" href="#quote">Start a conversation ↗</a></div></section>
+<section class="section approach" id="approach"><div class="heading"><div><p class="eyebrow">THE NEXORA APPROACH</p><h2>Clear steps.<br><em>Careful handling.</em></h2></div><p>We aim to make the process easier to understand, from your first enquiry through the agreed shipping arrangements.</p></div><div class="steps"><div class="step"><span>01</span><h3>Tell us what you need</h3><p>Share cargo details, origin, destination and preferred timing.</p></div><div class="step"><span>02</span><h3>Discuss the options</h3><p>Our team can review your enquiry and discuss suitable service options.</p></div><div class="step"><span>03</span><h3>Confirm arrangements</h3><p>Review the agreed scope, pricing and shipping arrangements.</p></div><div class="step"><span>04</span><h3>Stay informed</h3><p>Receive updates through the communication channels agreed for your shipment.</p></div></div></section>
+<section class="mosaic"><div class="mosaic-title"><p class="eyebrow light">A WORLD IN MOTION</p><h2>From here<br>to <em>everywhere.</em></h2></div>
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Ocean" loading="lazy">
+<img src="https://images.unsplash.com/photo-1543168256-418811576931?auto=format&fit=crop&w=900&q=85" alt="Cargo handling" loading="lazy">
+<img src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=900&q=85" alt="Air freight" loading="lazy">
+<img src="https://images.unsplash.com/photo-1565610222536-ef125c59da2e?auto=format&fit=crop&w=900&q=85" alt="Warehouse storage" loading="lazy">
+</section>
+<section class="section quote" id="quote"><div class="quote-intro"><p class="eyebrow light">LET'S GET MOVING</p><h2>Your next shipment<br>starts <em>here.</em></h2><p>Share a few details and the Nexora team can review your enquiry and get back to you.</p></div>
+<form class="quote-form" id="quoteForm"><h3>Request a shipping quote</h3><p>Fields marked * are required.</p><label for="name">Full name *</label><input id="name" name="name" required autocomplete="name" placeholder="Your full name"><label for="email">Email address *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" placeholder="Your contact number"><label for="service">Service required *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Freight forwarding</option><option>Parcel shipping</option><option>Warehousing</option><option>Ground transportation</option><option>Air cargo enquiry</option><option>Other</option></select><div class="row"><div><label for="origin">Origin *</label><input id="origin" name="origin" required placeholder="Shipping from"></div><div><label for="destination">Destination *</label><input id="destination" name="destination" required placeholder="Shipping to"></div></div><label for="details">Shipment details</label><textarea id="details" name="details" rows="4" placeholder="Cargo type, approximate weight, dimensions and preferred dates..."></textarea><button class="btn gold submit" type="submit">Send quote request ↗</button><p class="message" id="formMessage" aria-live="polite"></p><small>Your information is used to respond to your shipping enquiry. Do not submit payment card details.</small></form></section>
+<section class="section reviews" id="reviews"><p class="eyebrow">THE CLIENT EXPERIENCE</p><h2 class="copy h2">Trust is built<br><em>one interaction at a time.</em></h2><div class="review-note"><strong>YOUR CLIENT STORIES BELONG HERE</strong>Add verified customer testimonials here after receiving permission from real customers. No invented reviews are included.</div></section>
+<section class="closing"><p class="eyebrow light">NEXORA LOGISTICS · CALIFORNIA, USA</p><h2>Let's move<br><em>what matters.</em></h2><a class="btn gold" href="#quote">Request a quote ↗</a></section>
+</main>
+<footer id="contact"><div class="footer-grid"><div><a class="brand" href="#home"><span class="brand-symbol">N</span><span class="brand-name">NEXORA<small>LOGISTICS</small></span></a><p>Moving your world. Delivering possibilities.</p></div><div><h4>EXPLORE</h4><a href="#about">About Nexora</a><a href="#services">Our services</a><a href="#approach">Our approach</a></div><div><h4>GET STARTED</h4><a href="#quote">Request a quote</a><a href="mailto:hello@nexoralogistics.com">Email enquiries</a></div><div><h4>LOCATION</h4><p>California, United States</p><p>Contact us for service availability and shipping enquiries.</p></div></div><div class="footer-bottom"><span>© <span id="year"></span> Nexora Logistics. All rights reserved.</span><span>Shipping without limits.</span></div></footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const menu=document.getElementById("menuToggle"),nav=document.getElementById("navigation");
+menu.addEventListener("click",()=>nav.classList.toggle("open"));
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-app.js";
+import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.0.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB97VqeuFjNGg1xLDGoSLICQt399pwqreY",
+  authDomain: "work-1bd66.firebaseapp.com",
+  projectId: "work-1bd66",
+  storageBucket: "work-1bd66.firebasestorage.app",
+  messagingSenderId: "242809896604",
+  appId: "1:242809896604:web:4abb10e04844379c6df759"
+};
+
+const form=document.getElementById("quoteForm");
+const message=document.getElementById("formMessage");
+const button=form.querySelector("button");
+try {
+  if (firebaseConfig.apiKey !== "PASTE_YOUR_FIREBASE_API_KEY") {
+    const app=initializeApp(firebaseConfig);
+    const db=getFirestore(app);
+    form.addEventListener("submit",async e=>{
+      e.preventDefault();
+      button.disabled=true;button.textContent="Sending request…";message.textContent="";
+      const data=Object.fromEntries(new FormData(form).entries());
+      try {
+        await addDoc(collection(db,"quotes"),{
+          name:data.name.trim(),email:data.email.trim().toLowerCase(),
+          phone:(data.phone||"").trim(),service:data.service,
+          origin:data.origin.trim(),destination:data.destination.trim(),
+          details:(data.details||"").trim(),status:"new",createdAt:serverTimestamp()
+        });
+        form.reset();message.textContent="Thank you. Your enquiry has been received.";
+      } catch(err) {
+        console.error(err);message.textContent="We couldn't send your enquiry. Please try again later.";
+      } finally {button.disabled=false;button.textContent="Send quote request ↗";}
+    });
+  } else {
+    form.addEventListener("submit",e=>{
+      e.preventDefault();
+      message.textContent="Firebase setup is not complete yet. Add your Firebase API key to activate quote submissions.";
+    });
+  }
+} catch(err) { console.error("Firebase initialization failed:",err); }
+</script>
+</body>
+</html>
